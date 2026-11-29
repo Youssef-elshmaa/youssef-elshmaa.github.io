@@ -7,34 +7,36 @@
   <meta name="description" content="Youssef Elshamaa — Android, Flutter and web developer.">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    :root { --bg: #0d1017; --card: #151a23; --line: #232a36; --text: #e6e9ef; --muted: #9aa3b2; --accent: #5b9cff; }
+    :root { --bg: #0a0a0a; --card: #141414; --line: #2a2a2a; --text: #f5f5f5; --muted: #a3a3a3; --accent: #ffffff; }
     body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #555; }
+    .btn, nav a { text-decoration: none; }
     a:hover { text-decoration: underline; }
-    nav { position: sticky; top: 0; background: rgba(13,16,23,.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 10; }
+    nav { position: sticky; top: 0; background: rgba(10,10,10,.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 10; }
     nav .wrap { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; }
     nav .logo { font-weight: 700; font-family: ui-monospace, Consolas, monospace; color: var(--text); }
     nav .links a { margin-left: 20px; color: var(--muted); font-size: .95rem; }
     .wrap { max-width: 920px; margin: 0 auto; }
     section { padding: 70px 24px; }
     .hero { padding-top: 110px; }
-    .hero .hi { font-family: ui-monospace, Consolas, monospace; color: var(--accent); }
+    .hero .hi { font-family: ui-monospace, Consolas, monospace; color: #737373; }
     .hero h1 { font-size: 2.8rem; line-height: 1.2; margin: 8px 0 14px; }
     .hero p { color: var(--muted); max-width: 600px; font-size: 1.1rem; }
     .hero .cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
     .btn { display: inline-block; padding: 11px 22px; border-radius: 8px; font-weight: 600; border: 1px solid var(--accent); }
-    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.primary { background: var(--accent); color: #0a0a0a; }
+    .btn:not(.primary) { color: var(--text); border-color: #555; }
     h2 { font-size: 1.5rem; margin-bottom: 22px; }
-    h2 span { color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-size: 1rem; margin-right: 8px; }
+    h2 span { color: #737373; font-family: ui-monospace, Consolas, monospace; font-size: 1rem; margin-right: 8px; }
     .about p { color: var(--muted); max-width: 680px; margin-bottom: 12px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
     .card h3 { font-size: 1.05rem; margin-bottom: 10px; }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; background: #1c2330; border: 1px solid var(--line); color: var(--text); padding: 4px 10px; border-radius: 999px; }
+    .tag { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; background: #1c1c1c; border: 1px solid var(--line); color: var(--text); padding: 4px 10px; border-radius: 999px; }
     .timeline { border-left: 2px solid var(--line); padding-left: 22px; }
     .step { position: relative; margin-bottom: 22px; }
-    .step::before { content: ""; position: absolute; left: -29px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+    .step::before { content: ""; position: absolute; left: -29px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: #d4d4d4; }
     .step h3 { font-size: 1rem; }
     .step p { color: var(--muted); font-size: .95rem; }
     footer { border-top: 1px solid var(--line); text-align: center; color: var(--muted); padding: 30px 24px; font-size: .9rem; }

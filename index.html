@@ -3,65 +3,119 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Youssef Elshamaa — Freelancer</title>
+  <title>Youssef Elshamaa — Developer</title>
+  <meta name="description" content="Youssef Elshamaa — Android, Flutter and web developer.">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: #0f1115;
-      color: #e8e8e8;
-      line-height: 1.6;
-    }
-    header, section { max-width: 900px; margin: 0 auto; padding: 60px 24px; }
-    header { text-align: center; padding-top: 100px; }
-    h1 { font-size: 2.6rem; }
-    h2 { font-size: 1.6rem; margin-bottom: 20px; color: #4f8cff; }
-    .tagline { color: #a0a4ad; margin: 12px 0 28px; font-size: 1.15rem; }
-    .btn {
-      display: inline-block; background: #4f8cff; color: #fff;
-      padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 600;
-    }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .card { background: #181b22; border: 1px solid #262a33; border-radius: 12px; padding: 20px; }
-    .card h3 { margin-bottom: 8px; }
-    .card p { color: #a0a4ad; }
-    footer { text-align: center; color: #6b7080; padding: 40px 24px; }
+    :root { --bg: #0d1017; --card: #151a23; --line: #232a36; --text: #e6e9ef; --muted: #9aa3b2; --accent: #5b9cff; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { position: sticky; top: 0; background: rgba(13,16,23,.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 10; }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; }
+    nav .logo { font-weight: 700; font-family: ui-monospace, Consolas, monospace; color: var(--text); }
+    nav .links a { margin-left: 20px; color: var(--muted); font-size: .95rem; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    section { padding: 70px 24px; }
+    .hero { padding-top: 110px; }
+    .hero .hi { font-family: ui-monospace, Consolas, monospace; color: var(--accent); }
+    .hero h1 { font-size: 2.8rem; line-height: 1.2; margin: 8px 0 14px; }
+    .hero p { color: var(--muted); max-width: 600px; font-size: 1.1rem; }
+    .hero .cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 11px 22px; border-radius: 8px; font-weight: 600; border: 1px solid var(--accent); }
+    .btn.primary { background: var(--accent); color: #fff; }
+    h2 { font-size: 1.5rem; margin-bottom: 22px; }
+    h2 span { color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-size: 1rem; margin-right: 8px; }
+    .about p { color: var(--muted); max-width: 680px; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { font-family: ui-monospace, Consolas, monospace; font-size: .82rem; background: #1c2330; border: 1px solid var(--line); color: var(--text); padding: 4px 10px; border-radius: 999px; }
+    .timeline { border-left: 2px solid var(--line); padding-left: 22px; }
+    .step { position: relative; margin-bottom: 22px; }
+    .step::before { content: ""; position: absolute; left: -29px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+    .step h3 { font-size: 1rem; }
+    .step p { color: var(--muted); font-size: .95rem; }
+    footer { border-top: 1px solid var(--line); text-align: center; color: var(--muted); padding: 30px 24px; font-size: .9rem; }
+    @media (max-width: 600px) { .hero h1 { font-size: 2.1rem; } nav .links a { margin-left: 12px; } }
   </style>
 </head>
 <body>
 
-  <header>
-    <h1>Youssef Elshamaa</h1>
-    <p class="tagline">Video Editor &amp; Graphic Designer</p>
-    <a class="btn" href="#contact">Hire me</a>
-  </header>
+  <nav>
+    <div class="wrap">
+      <span class="logo">yf.dev</span>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
 
-  <section id="services">
-    <h2>Services</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Video Editing</h3>
-        <p>Short videos, reels and YouTube edits.</p>
-      </div>
-      <div class="card">
-        <h3>Photo Editing</h3>
-        <p>Retouching, backgrounds and enhancements.</p>
-      </div>
-      <div class="card">
-        <h3>Logo Design</h3>
-        <p>Clean, simple logos for brands and creators.</p>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hi">// hello, world</div>
+      <h1>I'm Youssef Elshamaa.</h1>
+      <p>A developer working with Android, Flutter, Windows and web technologies. I enjoy building apps end to end, from the interface to the backend.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/Youssef-elshmaa">GitHub</a>
+        <a class="btn" href="#contact">Contact</a>
       </div>
     </div>
   </section>
 
-  <section id="work">
-    <h2>My Work</h2>
-    <p>Coming soon.</p>
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2><span>01.</span>About</h2>
+      <p>I build software across mobile, desktop and the web. I like understanding how systems fit together: native Android apps talking to PHP/MySQL backends, cross-platform Flutter apps, and the small details that make an interface feel good.</p>
+      <p>Right now I'm focused on strengthening my fundamentals and publishing my own open-source projects here and on GitHub.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2><span>02.</span>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Mobile</h3>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Android</span><span class="tag">Flutter</span><span class="tag">Dart</span></div>
+        </div>
+        <div class="card">
+          <h3>Web &amp; Backend</h3>
+          <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        </div>
+        <div class="card">
+          <h3>Desktop &amp; Tools</h3>
+          <div class="tags"><span class="tag">C++</span><span class="tag">Windows</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <div class="wrap">
+      <h2><span>03.</span>Learning path</h2>
+      <div class="timeline">
+        <div class="step"><h3>Kotlin fundamentals</h3><p>Language basics, coroutines and clean code.</p></div>
+        <div class="step"><h3>Android with Jetpack Compose</h3><p>Modern declarative UI, state and architecture.</p></div>
+        <div class="step"><h3>PHP &amp; MySQL backends</h3><p>REST APIs, authentication and database design.</p></div>
+        <div class="step"><h3>Open-source projects</h3><p>Shipping my own apps and publishing them on GitHub.</p></div>
+        <div class="step"><h3>Flutter</h3><p>Cross-platform apps for mobile and desktop.</p></div>
+      </div>
+    </div>
   </section>
 
   <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:yielshmaa@gmail.com" style="color:#4f8cff">yielshmaa@gmail.com</a></p>
+    <div class="wrap">
+      <h2><span>04.</span>Contact</h2>
+      <div class="grid">
+        <div class="card"><h3>Email</h3><a href="mailto:yielshmaa@gmail.com">yielshmaa@gmail.com</a></div>
+        <div class="card"><h3>GitHub</h3><a href="https://github.com/Youssef-elshmaa">@Youssef-elshmaa</a></div>
+      </div>
+    </div>
   </section>
 
   <footer>&copy; 2026 Youssef Elshamaa</footer>
